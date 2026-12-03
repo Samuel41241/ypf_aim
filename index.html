@@ -15,13 +15,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="assets/YPF-Logo.jpg" type="x/image-icon" />
+    <link rel="icon" href="assets/YPF-Logo.jpg" type="image/jpeg" />
   </head>
 
   <body>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Young Professionals Forum home">
-        <!-- LOGO PLACEHOLDER: replace this div with your YPF logo -->
         <img
           class="brand-logo"
           src="assets/YPF-Logo.jpg"
@@ -38,7 +37,6 @@
         <a class="active" href="#home">Home</a>
         <a href="#sessions">Sessions</a>
         <a href="#speakers">Speakers</a>
-        <a href="#partners">Partners</a>
         <a class="nav-apply" href="#apply">Apply Now</a>
       </nav>
 
@@ -48,15 +46,14 @@
     <main>
       <!-- HERO -->
       <section class="hero" id="home">
-        <div class="hero-overlay"></div>
-
-        <!-- HERO ASSETS: replace these filenames with your own assets. -->
         <div class="hero-background" aria-hidden="true"></div>
         <img
           class="hero-person"
-          src="assets/image_for_hero.png"
+          src="assets/heroImage.jpeg"
           alt="Young professional looking over a city"
         />
+        <!-- 90deg green gradient + soft blur cast over the image -->
+        <div class="hero-overlay" aria-hidden="true"></div>
 
         <div class="hero-content">
           <div class="eyebrow">AMBASSADORS IN MARKETPLACE 1.0</div>
@@ -211,7 +208,7 @@
         ></div>
       </section>
 
-      <!-- SPEAKERS -->
+      <!-- SPEAKERS (CSS grid: all 8 cards now live inside ONE .speaker-track) -->
       <section class="speakers" id="speakers">
         <div class="speaker-intro">
           <div class="section-kicker">MEET OUR</div>
@@ -227,72 +224,122 @@
 
         <div class="speaker-carousel">
           <div class="speaker-track">
-            <!-- SPEAKER IMAGE PLACEHOLDERS: replace src with your real speaker photos -->
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/men_headshort.jpg" alt="Speaker 1 photo" />
+                <img
+                  src="assets/Oluwaseun_Y.png"
+                  alt="Dr. (Engr.) Oluwaseun Y. Alabi"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>Foresight &amp; Strategy Consultant</h4>
-                <p>Navigating the VUCA world with confidence.</p>
+                <h3>Dr. (Engr.) Oluwaseun Y. Alabi</h3>
+                <h4>PMP, MBA, FNSE</h4>
+                <p>ENTREPRENEURSHIP AND WEALTH CREATION</p>
                 <i></i>
               </div>
             </article>
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/men_headshort.jpg" alt="Speaker 2 photo" />
+                <img
+                  src="assets/titi_o.png"
+                  alt="Mrs. Titi Ojo"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>Entrepreneur &amp; Business Strategist</h4>
-                <p>Diversify. Build. Stay Resilient.</p>
+                <h3>Mrs. Titi Ojo</h3>
+                <h4>NBDSP, PMP</h4>
+                <p>ENTREPRENEURSHIP AND WEALTH CREATION</p>
                 <i></i>
               </div>
             </article>
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/men_headshort.jpg" alt="Speaker 3 photo" />
+                <img
+                  src="assets/Jonathan_O.png"
+                  alt="Mr. Jonathan Obise"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>Tech &amp; Innovation Lead</h4>
-                <p>
-                  Mega trends and opportunities for artisans and professionals.
-                </p>
+                <h3>Mr. Jonathan Obise</h3>
+                <h4>MODERATOR</h4>
+                <p>ENTREPRENEURSHIP AND WEALTH CREATION</p>
                 <i></i>
               </div>
             </article>
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/women_heashort.jpg" alt="Speaker 4 photo" />
+                <img
+                  src="assets/Ibukun_j.jpg"
+                  alt="Dr. Ibukunoluwa Jeremiah Akinrinde"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>AI &amp; Digital Tools Coach</h4>
-                <p>Practical AI for your personal and business growth.</p>
+                <h3>Dr. Ibukunoluwa Jeremiah Akinrinde</h3>
+                <h4>FIMC, CMC, FMNES</h4>
+                <p>ENTREPRENEURSHIP AND WEALTH CREATION</p>
                 <i></i>
               </div>
             </article>
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/women_heashort.jpg" alt="Speaker 5 photo" />
+                <img
+                  src="assets/Olubanke_S.png"
+                  alt="Bldr (Mrs.) Olubanke Sole"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>Content Strategist &amp; Social Media Expert</h4>
-                <p>Tell your story. Grow your brand.</p>
+                <h3>Bldr (Mrs.) Olubanke Sole</h3>
+                <h4>MNIOB</h4>
+                <p>RELATIONSHIPS AND FAMILY</p>
                 <i></i>
               </div>
             </article>
             <article class="speaker-card">
               <div class="speaker-photo">
-                <img src="assets/men_headshort.jpg" alt="Speaker 6 photo" />
+                <img
+                  src="assets/Jonathan_T.png"
+                  alt="Dr. Jonathan Timothy Auta"
+                  loading="lazy"
+                />
               </div>
               <div class="speaker-info">
-                <h3>WATCH OUT!</h3>
-                <h4>Faith &amp; Life Coach</h4>
-                <p>Spiritual grounding for lasting success.</p>
+                <h3>Dr. Jonathan Timothy Auta</h3>
+                <p>STRATEGIC AND FUTURE INTELLIGENCE</p>
+                <i></i>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div class="speaker-photo">
+                <img
+                  src="assets/Daniel_ad.png"
+                  alt="Mr. Ireoluwa Daniel Adegoke"
+                  loading="lazy"
+                />
+              </div>
+              <div class="speaker-info">
+                <h3>Mr. Ireoluwa Daniel Adegoke</h3>
+                <h4>PMP</h4>
+                <p>CAREER AND HUMAN CAPITAL DEVELOPMENT</p>
+                <i></i>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div class="speaker-photo">
+                <img
+                  src="assets/Tosin_o.png"
+                  alt="Dr. Tosin Ola"
+                  loading="lazy"
+                />
+              </div>
+              <div class="speaker-info">
+                <h3>Dr. Tosin Ola</h3>
+                <h4>FWACP (Cardiology)</h4>
+                <p>FAMILY AND PERSONAL WELLBEING</p>
                 <i></i>
               </div>
             </article>
@@ -301,64 +348,6 @@
         <div
           class="carousel-dots speaker-dots"
           aria-label="Speaker carousel navigation"
-        ></div>
-      </section>
-
-      <!-- PARTNERS -->
-      <section class="partners" id="partners">
-        <div class="partner-copy">
-          <div class="section-kicker">OUR</div>
-          <h2>Partners</h2>
-          <p>
-            We are proud to partner with organisations and brands that share our
-            vision for a resilient, prosperous future.
-          </p>
-        </div>
-
-        <div class="partner-carousel">
-          <div class="partner-track">
-            <!-- PARTNER LOGO PLACEHOLDERS -->
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 1 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 2 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 3 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 4 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 5 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-            <div class="partner-card">
-              <div class="partner-logo">
-                <img src="assets/YPF-Logo.jpg" alt="Partner 6 logo" />
-              </div>
-              <strong>WATCH OUT!</strong>
-            </div>
-          </div>
-        </div>
-        <div
-          class="carousel-dots partner-dots"
-          aria-label="Partner carousel navigation"
         ></div>
       </section>
 
@@ -393,7 +382,6 @@
 
     <footer class="footer">
       <div class="footer-brand">
-        <!-- FOOTER LOGO PLACEHOLDER -->
         <img
           class="footer-logo"
           src="assets/YPF-Logo.jpg"
