@@ -802,6 +802,54 @@ h2 {
   font-weight: 700;
 }
 
+/* HOST & SPEAKER SECTION */
+.host_patron {
+  margin: 40px;
+}
+.host-images_write-up {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.Host_articles {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 15px;
+}
+.host_articles_write_up {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  text-align: center;
+  max-height: 400px;
+  max-width: fit-content;
+  /* background-color: #a8bda5; */
+}
+.host_articles_write_up .host-photo img {
+  width: 350px;
+  height: auto;
+  border-radius: 30px;
+}
+.host-btn {
+  border: none;
+  color: white;
+  background-color: var(--deep-green);
+  padding: 8px 10px;
+  width: 100px;
+  border-radius: 20px;
+  margin-top: 15px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  letter-spacing: 15%;
+}
+.host-info h3 {
+  font-size: 20px;
+  font-weight: 800;
+}
+.host-photo img {
+  max-height: 400px;
+}
+
 /* ==========================================================
    RESPONSIVE BREAKPOINTS (desktop-first, largest → smallest)
    Each step re-sets the hero type, image framing, grid
@@ -820,6 +868,12 @@ h2 {
   .speakers {
     padding-left: calc((100% - 1560px) / 2);
     padding-right: calc((100% - 1560px) / 2);
+  }
+  .host_articles_write_up {
+    padding-left: calc((100% - 1560px) / 2);
+    padding-right: calc((100% - 1560px) / 2);
+
+    /* background-color: #a8bda5; */
   }
 }
 
@@ -1154,6 +1208,9 @@ h2 {
   }
   .hero-person {
     height: 260px;
+  }
+  .host_articles_write_up {
+    flex-direction: column;
   }
 
   .primary-btn {
