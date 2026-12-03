@@ -673,7 +673,7 @@ h2 {
 }
 
 .speaker-info p {
-  font-family: cursive;
+  font-family: "Times New Roman", Times, serif;
   font-style: italic;
   font-size: 12px;
   line-height: 1.35;
@@ -802,6 +802,10 @@ h2 {
   font-weight: 700;
 }
 
+.Profession_discrip {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
 /* HOST & SPEAKER SECTION */
 .host_patron {
   margin: 40px;
@@ -813,13 +817,13 @@ h2 {
 }
 .Host_articles {
   display: flex;
-  justify-content: space-between;
+  /* justify-content: space-between; */
   margin-top: 30px;
   gap: 15px;
 }
 .host_articles_write_up {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
   align-items: flex-end;
   text-align: center;
   max-height: 400px;
